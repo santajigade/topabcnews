@@ -4,8 +4,9 @@ Goal: bring every post published before 2026-11-20 up to the writing rules in CL
 
 ## Each run
 1. `git pull --rebase origin main` first; the auto writer pushes several times a day.
-2. Take the first **10** lines with status `todo` in `UPGRADE_QUEUE.txt`. Never more than 10 per run.
-3. For each post, read it fully and decide one of three outcomes:
+2. Take the first **15** lines with status `todo` in `UPGRADE_QUEUE.txt`. Never more than 15 per run (noindex decisions are quick; real upgrades still need full research).
+3. For each post, read it fully and decide one of three outcomes.
+   **Focus rule (2026-11-30):** the site now covers only Yojana, Education (recruitment, exams, results, scholarships) and Finance (practical household money guides). Posts in World, Technology, Sports, Health, Science, Entertainment, Bollywood and Automobile get **B. Noindex** by default. Exception: if such a post is really an evergreen India how-to that fits Finance or Education (for example "download PAN card from DigiLocker"), upgrade it and change its `category` to Finance or Education. Yojana, Education and Finance posts get **A. Upgrade** unless they are stale one day news.
 
 **A. Upgrade** (the normal case, for any story that is still useful or searchable: schemes, exams, recruitment, tax, prices, launches, technology explainers, evergreen topics, major world events):
 - Keep the slug, `date`, category, featured image and the core story. Do not change the URL.
