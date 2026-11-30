@@ -1,8 +1,9 @@
 ---
-title: "Spain Election 2026: Polls Give PP and Vox a Majority Before Nov 29"
+title: "Spain Election 2026 Result: PP and Vox Win Majority, Polls Compared"
 slug: "spain-election-2026-polls-pp-vox-majority"
-description: "Spain votes on November 29 after Pedro Sanchez called a snap poll over housing. What the polls say, how 176 seats are won, and when results come in IST."
+description: "PP won 132 seats, PSOE 116 and Vox 52 in Spain's November 29 election. Results against the polls, how 176 seats are reached, and the December 23 next step."
 date: 2026-11-17T16:40:00+05:30
+updated: 2026-11-30T07:15:00+05:30
 category: "World"
 tags: ["Spain election", "Pedro Sanchez", "Alberto Nunez Feijoo", "Vox", "Europe", "housing crisis"]
 keywords: "Spain election 2026, Spain general election November 29, Spain polls PP Vox, Pedro Sanchez snap election, Spain election results time IST"
@@ -22,9 +23,33 @@ sources:
     url: "https://www.aljazeera.com/news/2026/10/12/far-right-surges-as-crises-threaten-sanchez-could-vox-lead-spain"
   - name: "Wikipedia: 2026 Spanish general election (electoral system and calendar)"
     url: "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+  - name: "AP via Santa Maria Times: Conservative and far-right parties win Spain's national election, defeating Sanchez (Nov 30, 2026)"
+    url: "https://santamariatimes.com/ap/business/conservative-and-far-right-parties-win-spain-s-national-election-defeating-s-nchez/article_1e6e5a29-5d34-51fd-8424-40b016ed5ac1.html"
+  - name: "Spain in English: PP wins Spain's general election as Vox surge gives right an absolute majority (Nov 30, 2026)"
+    url: "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"
+  - name: "3News: Spain's conservatives lead election count but would likely need far-right Vox to govern (Nov 29, 2026)"
+    url: "https://3news.com/news/world/spain-election-results"
 ---
 
 Spain goes to the polls on Sunday, November 29, 2026, in a snap general election that most surveys say the right is set to win. Prime Minister Pedro Sanchez called the vote in early October, months ahead of the July 2027 deadline, after parliament threw out his housing measures. With 12 days to go, private polls show the conservative People's Party (PP) and the far-right Vox together above the 176 seats needed for a majority, even as Sanchez's Socialists have narrowed the gap in some surveys. Here is what is at stake and how to read the numbers.
+
+## Update (November 30, 2026): PP and Vox Win a Majority, Sanchez Concedes
+
+The polls were right about the majority but wrong about its shape. With 99.8% of votes counted, the PP won **132 seats**, the Socialists **116** and Vox **52**, the <a href="https://santamariatimes.com/ap/business/conservative-and-far-right-parties-win-spain-s-national-election-defeating-s-nchez/article_1e6e5a29-5d34-51fd-8424-40b016ed5ac1.html" target="_blank" rel="noopener">Associated Press reported</a>. Together the PP and Vox hold 184 seats, eight more than the 176 needed. Spain in English, citing Interior Ministry figures, put the bloc at 186 once the two seats of the PP's Navarra ally UPN are added. Turnout was 79.52%, AP said, close to the modern record of 79.97% set in 1982.
+
+| Party | 2023 result | El Pais poll (Nov 13) | 2026 result |
+|---|---|---|---|
+| PP | 138 | 129 | 132 |
+| PSOE | 121 | 118 | 116 |
+| Vox | 33 | 61 | 52 |
+
+Vox gained 19 seats but finished below every poll in the table further down, all of which had it at 61 or more. The state pollster CIS, which had the Socialists first with 138.5 seats, missed by the widest margin. On the left, the Frente Amplio list led by Ada Colau won 10 seats, against 31 for Sumar in 2023, and Podemos won none, Spain in English reported. In Catalonia, ERC rose from 7 seats to 11 and Junts fell from 7 to 5.
+
+Sanchez conceded in a phone call to PP leader Alberto Nunez Feijoo. "Today is a sad day for our country," he said, adding that his party would lead the opposition. Feijoo told supporters, "With a great victory comes a great responsibility," and Vox leader Santiago Abascal declared "Mission complete!" according to AP.
+
+**What happens next:** the new Congress and Senate meet on December 23. Overseas ballots are added in the final count from December 4 to 7, which can still move a seat or two. King Felipe VI then consults the parties and proposes a candidate, who needs 176 votes in the first investiture ballot or a simple majority in a second vote 48 hours later. Feijoo and Abascal still have to decide whether Vox joins a coalition or backs Feijoo from outside the government. If Vox takes cabinet posts, AP noted, it would be the first time a far-right party has shared national power in Spain since Francisco Franco's death in 1975. Sanchez stays on as head of an interim government until a new one takes office.
+
+The sections below are our pre-election guide from November 17 and have not been changed.
 
 ## How a Housing Vote Brought Down the Government
 
