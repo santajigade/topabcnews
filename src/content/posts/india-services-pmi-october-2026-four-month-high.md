@@ -9,6 +9,7 @@ keywords: "India services PMI October 2026, HSBC India PMI, manufacturing PMI 54
 image: "/images/posts/india-services-pmi-october-2026-four-month-high.webp"
 imageAlt: "Graphic showing India's services PMI rising to 55.8 in October 2026"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "All India Radio News: HSBC PMI rises to 55.8 last month from 55.2 in preceding month"
     url: "https://newsonair.gov.in/hsbc-pmi-rises-to-55-8-last-month-from-55-2-in-preceding-month/"

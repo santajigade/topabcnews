@@ -9,6 +9,7 @@ keywords: "Anuj Shrivatri, India 100th Grandmaster, Madhya Pradesh first GM, Ind
 image: "/images/posts/anuj-shrivatri-india-100th-chess-grandmaster.webp"
 imageAlt: "Anuj Shrivatri India's 100th chess grandmaster featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ESPN, India gets 100th chess grandmaster in Anuj Shrivatri"
     url: "https://www.espn.com/chess/story/_/id/50420444/india-100-chess-grand-master-gm-anuj-shrivatri"

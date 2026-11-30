@@ -9,6 +9,7 @@ keywords: "new zealand election 2026, new zealand election results, luxon hipkin
 image: "/images/posts/new-zealand-election-2026-preliminary-results.webp"
 imageAlt: "New Zealand election 2026 preliminary results featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Electoral Commission New Zealand, 2026 General Election preliminary results"
     url: "https://elections.nz/media-and-news/2026/2026-general-election-preliminary-results"

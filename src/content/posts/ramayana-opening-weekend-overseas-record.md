@@ -9,6 +9,7 @@ keywords: "ramayana opening weekend collection, ramayana worldwide box office, r
 image: "/images/posts/ramayana-opening-weekend-overseas-record.webp"
 imageAlt: "Ramayana Part One opening weekend box office featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Deccan Chronicle (PTI), Ramayana rakes in Rs 375 crore globally on opening weekend"
     url: "https://www.deccanchronicle.com/entertainment/ramayana-rakes-in-rs-375-crore-globally-on-opening-weekend-2002766"

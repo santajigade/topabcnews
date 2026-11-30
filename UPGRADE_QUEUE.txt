@@ -60,21 +60,21 @@ done 2026-11-25 | nasa-swift-observatory-reenters-over-indonesia | Science | 202
 done 2026-11-25 | mississippi-alaska-senate-races-still-counting | World | 2026-11-08 | 973
 noindex 2026-11-25 | sao-paulo-grand-prix-2026-norris-pole | Sports | 2026-11-08 | 847
 done 2026-11-25 | polar-vortex-weakening-record-early-2026 | Science | 2026-11-08 | 953
-todo | india-services-pmi-october-2026-four-month-high | Finance | 2026-11-08 | 784
-todo | new-zealand-election-2026-preliminary-results | World | 2026-11-08 | 1045
-todo | india-horizon-europe-association-talks-concluded | Science | 2026-11-08 | 787
-todo | godzilla-minus-zero-box-office-opening-record | Entertainment | 2026-11-08 | 856
-todo | japan-earthquake-shizuoka-aichi-magnitude-5-7 | World | 2026-11-08 | 813
-todo | youth-olympics-2026-india-medal-tally-taniya-silver | Sports | 2026-11-08 | 887
-todo | muhurat-trading-2026-sensex-nifty-close-lower | Finance | 2026-11-08 | 965
-todo | norris-wins-sao-paulo-gp-mercedes-title | Sports | 2026-11-09 | 890
-todo | us-task-force-iron-gate-iran-land-routes | World | 2026-11-09 | 854
-todo | ramayana-opening-weekend-overseas-record | Bollywood | 2026-11-09 | 780
-todo | egypt-train-collision-giza-al-ayyat | World | 2026-11-09 | 901
-todo | anuj-shrivatri-india-100th-chess-grandmaster | Sports | 2026-11-09 | 808
-todo | asian-stocks-rebound-taiwan-nikkei-ai-rally | Finance | 2026-11-09 | 962
-todo | cop31-opens-antalya-climate-finance-dispute | World | 2026-11-09 | 1072
-todo | sensex-nifty-close-november-9-psu-banks | Finance | 2026-11-09 | 871
+noindex 2026-11-30 | india-services-pmi-october-2026-four-month-high | Finance | 2026-11-08 | 784
+noindex 2026-11-30 | new-zealand-election-2026-preliminary-results | World | 2026-11-08 | 1045
+noindex 2026-11-30 | india-horizon-europe-association-talks-concluded | Science | 2026-11-08 | 787
+noindex 2026-11-30 | godzilla-minus-zero-box-office-opening-record | Entertainment | 2026-11-08 | 856
+noindex 2026-11-30 | japan-earthquake-shizuoka-aichi-magnitude-5-7 | World | 2026-11-08 | 813
+noindex 2026-11-30 | youth-olympics-2026-india-medal-tally-taniya-silver | Sports | 2026-11-08 | 887
+noindex 2026-11-30 | muhurat-trading-2026-sensex-nifty-close-lower | Finance | 2026-11-08 | 965
+noindex 2026-11-30 | norris-wins-sao-paulo-gp-mercedes-title | Sports | 2026-11-09 | 890
+noindex 2026-11-30 | us-task-force-iron-gate-iran-land-routes | World | 2026-11-09 | 854
+noindex 2026-11-30 | ramayana-opening-weekend-overseas-record | Bollywood | 2026-11-09 | 780
+noindex 2026-11-30 | egypt-train-collision-giza-al-ayyat | World | 2026-11-09 | 901
+noindex 2026-11-30 | anuj-shrivatri-india-100th-chess-grandmaster | Sports | 2026-11-09 | 808
+noindex 2026-11-30 | asian-stocks-rebound-taiwan-nikkei-ai-rally | Finance | 2026-11-09 | 962
+noindex 2026-11-30 | cop31-opens-antalya-climate-finance-dispute | World | 2026-11-09 | 1072
+noindex 2026-11-30 | sensex-nifty-close-november-9-psu-banks | Finance | 2026-11-09 | 871
 todo | rubin-observatory-finds-two-milky-way-companions | Science | 2026-11-09 | 854
 todo | gaza-floods-tent-collapse-deir-el-balah | World | 2026-11-09 | 1047
 todo | ebola-bundibugyo-outbreak-drc-10000-cases | Health | 2026-11-09 | 1034

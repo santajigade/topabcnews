@@ -9,6 +9,7 @@ keywords: "godzilla minus zero box office, godzilla minus zero opening weekend, 
 image: "/images/posts/godzilla-minus-zero-box-office-opening-record.webp"
 imageAlt: "Godzilla Minus Zero box office opening featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Forbes, Godzilla Minus Zero eyes $32 million box office in opening weekend"
     url: "https://www.forbes.com/sites/timlammers/2026/11/06/godzilla-minus-zero-projected-to-earn-30-million-plus-in-opening-weekend/"

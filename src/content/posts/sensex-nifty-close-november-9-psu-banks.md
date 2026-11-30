@@ -9,6 +9,7 @@ keywords: "Sensex today, Nifty close November 9 2026, PSU bank index, stock mark
 image: "/images/posts/sensex-nifty-close-november-9-psu-banks.webp"
 imageAlt: "Graphic on Sensex and Nifty closing on November 9, 2026"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Business Standard: Stock Market Close: Sensex ends volatile trade 107 pts higher, Nifty at 25,045; PSU Bank index up 3%"
     url: "https://www.business-standard.com/markets/news/stock-market-live-november-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-update-126110900058_1.html"

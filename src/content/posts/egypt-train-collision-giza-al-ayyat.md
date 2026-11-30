@@ -9,6 +9,7 @@ keywords: "Egypt train collision, Giza train crash, al-Ayyat accident, Egypt rai
 image: "/images/posts/egypt-train-collision-giza-al-ayyat.webp"
 imageAlt: "Egypt train collision in Giza featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera, Train crash kills seven, injures dozens near Egypt's Cairo city"
     url: "https://www.aljazeera.com/news/2026/11/8/train-crash-kills-four-injures-dozens-near-egypts-cairo-city"

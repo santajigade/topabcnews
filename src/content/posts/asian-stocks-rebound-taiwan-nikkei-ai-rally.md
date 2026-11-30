@@ -9,6 +9,7 @@ keywords: "Asian stocks rebound, Taiwan stocks jump, Nikkei today, Sensex Nifty 
 image: "/images/posts/asian-stocks-rebound-taiwan-nikkei-ai-rally.webp"
 imageAlt: "Asian stock markets rebound featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "AP via News4Jax, Asian markets bounce back after a recovery for AI stocks on Wall Street"
     url: "https://www.news4jax.com/business/2026/11/09/asian-markets-bounce-back-after-a-recovery-for-ai-stocks-on-wall-street/"

@@ -9,6 +9,7 @@ keywords: "sao paulo grand prix 2026 result, norris wins brazil, mercedes constr
 image: "/images/posts/norris-wins-sao-paulo-gp-mercedes-title.webp"
 imageAlt: "Sao Paulo Grand Prix 2026 race result featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Sky Sports, Sao Paulo GP: Lando Norris wins wet race as Mercedes seal Constructors' Championship"
     url: "https://www.skysports.com/f1/news/13609694/sao-paulo-gp-lando-norris-wins-wet-race-for-mclaren-as-mercedes-seal-2026-f1-constructors-championship-in-brazil"

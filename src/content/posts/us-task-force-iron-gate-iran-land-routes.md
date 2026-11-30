@@ -9,6 +9,7 @@ keywords: "task force iron gate, us iran blockade, centcom iran land routes, str
 image: "/images/posts/us-task-force-iron-gate-iran-land-routes.webp"
 imageAlt: "US Task Force Iron Gate targeting Iran supply routes featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera, US launches task force to disrupt Iran's land-based supply routes"
     url: "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes"

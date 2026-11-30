@@ -9,6 +9,7 @@ keywords: "youth olympics 2026 india medal tally, taniya beach wrestling silver,
 image: "/images/posts/youth-olympics-2026-india-medal-tally-taniya-silver.webp"
 imageAlt: "Youth Olympics Dakar 2026 India medal tally featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "UNI India: Taniya wins India's maiden beach wrestling medal at Youth Olympics"
     url: "https://www.uniindia.com/sports/sports-wrestling-youth-olympic-dakar-india/239397"

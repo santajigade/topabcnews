@@ -9,6 +9,7 @@ keywords: "COP31 opening day, COP31 climate finance, COP31 Antalya agenda, Guter
 image: "/images/posts/cop31-opens-antalya-climate-finance-dispute.webp"
 imageAlt: "Graphic on the opening of the COP31 climate summit in Antalya"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Arab News: COP31 opens with leaders under pressure to tackle climate crisis"
     url: "https://www.arabnews.com/world/cop31-opens-with-leaders-under-pressure-to-tackle-climate-crisis-3010683"

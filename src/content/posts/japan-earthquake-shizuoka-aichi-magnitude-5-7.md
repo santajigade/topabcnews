@@ -9,6 +9,7 @@ keywords: "japan earthquake today, shizuoka earthquake, aichi earthquake injured
 image: "/images/posts/japan-earthquake-shizuoka-aichi-magnitude-5-7.webp"
 imageAlt: "Japan earthquake Shizuoka magnitude 5.7 featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera: Earthquake hits central Japan, injuring more than 20 people"
     url: "https://www.aljazeera.com/news/2026/11/8/earthquake-hits-central-japan-injuring-more-than-20-people"

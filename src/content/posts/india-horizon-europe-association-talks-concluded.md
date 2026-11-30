@@ -9,6 +9,7 @@ keywords: "horizon europe india, india eu research agreement, horizon europe ass
 image: "/images/posts/india-horizon-europe-association-talks-concluded.webp"
 imageAlt: "India joins Horizon Europe research programme featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "The Tribune (ANI), EU and India conclude negotiations on EUR 93.5 billion Horizon Europe Programme"
     url: "https://www.tribuneindia.com/news/artificial-intelligence/eu-and-india-conclude-negotiations-on-eur-93-5-billion-horizon-europe-programme"

@@ -9,6 +9,7 @@ keywords: "muhurat trading 2026 sensex nifty, samvat 2083 first session, muhurat
 image: "/images/posts/muhurat-trading-2026-sensex-nifty-close-lower.webp"
 imageAlt: "Muhurat trading 2026 Sensex and Nifty result featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Kotak Neo: Muhurat Trading 2026, Sensex and Nifty end lower in first session of Samvat 2083"
     url: "https://www.kotakneo.com/news/market-news/muhurat-trading-2026-highlights-sensex-nifty-samvat-2083/"
