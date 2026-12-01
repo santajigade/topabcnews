@@ -9,6 +9,7 @@ keywords: "Stranger Things Other Worlds, Stranger Things prequel, Other Worlds N
 image: "/images/posts/stranger-things-other-worlds-prequel-netflix.webp"
 imageAlt: "Graphic on Netflix's Stranger Things prequel series Other Worlds"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ABC News: 'Stranger Things' spinoff series 'Other Worlds' coming to Netflix"
     url: "https://abcnews.com/GMA/Culture/stranger-things-spinoff-series-other-worlds-netflix/story?id=137920727"

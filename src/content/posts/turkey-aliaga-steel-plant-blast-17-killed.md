@@ -9,6 +9,7 @@ keywords: "Turkey steel plant blast, Aliaga explosion, HABAS steel factory, Izmi
 image: "/images/posts/turkey-aliaga-steel-plant-blast-17-killed.webp"
 imageAlt: "Graphic on the deadly steel plant explosion in Aliaga, western Turkey"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "BBC (via AOL): Turkey steel factory blast kills at least 17 people"
     url: "https://www.aol.com/articles/turkey-steel-factory-blast-kills-180406000.html"

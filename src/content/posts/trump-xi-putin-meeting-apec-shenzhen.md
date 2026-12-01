@@ -9,6 +9,7 @@ keywords: "Trump Xi Putin meeting, APEC 2026 Shenzhen, trilateral summit, APEC s
 image: "/images/posts/trump-xi-putin-meeting-apec-shenzhen.webp"
 imageAlt: "Graphic on a possible Trump, Xi and Putin meeting at the APEC summit in Shenzhen"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Reuters (via Yahoo News): Trump thinks he will meet Xi and Putin at China APEC summit"
     url: "https://www.yahoo.com/news/articles/trump-thinks-meet-xi-putin-004942420.html"

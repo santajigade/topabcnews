@@ -9,6 +9,7 @@ keywords: "WMO State of the Climate 2026, 2026 warmest year, El Nino 2026, COP31
 image: "/images/posts/wmo-2026-among-four-warmest-years-cop31.webp"
 imageAlt: "Graphic on the WMO State of the Climate 2026 update released at COP31"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "WMO: State of the climate in 2026 gives new meaning to phrase off the charts"
     url: "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"

@@ -9,6 +9,7 @@ keywords: "NASA astronaut applications, NASA astronaut class 2026, become an ast
 image: "/images/posts/nasa-astronaut-applications-2026-deadline.webp"
 imageAlt: "Graphic on NASA opening applications for its next astronaut class"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "NASA Watch: NASA Astronaut Applications Open for Next Class, Due Dec. 3"
     url: "https://nasawatch.com/2026/11/07/nasa-astronaut-applications-next-class/"

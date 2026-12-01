@@ -9,6 +9,7 @@ keywords: "Pau Cubarsi Golden Boy, Golden Boy 2026 winner, Barcelona Golden Boy,
 image: "/images/posts/pau-cubarsi-wins-golden-boy-2026.webp"
 imageAlt: "Graphic on Barcelona defender Pau Cubarsi winning the 2026 Golden Boy award"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Goal: Barcelona defender Pau Cubarsi named 2026 Golden Boy winner"
     url: "https://www.goal.com/en/news/pau-cubarsi-2026-golden-boy-barcelona/blt7e7982e560c7e866"

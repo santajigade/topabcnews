@@ -9,6 +9,7 @@ keywords: "ebola outbreak drc, bundibugyo virus, ebola vaccine trial, ebola keny
 image: "/images/posts/ebola-bundibugyo-outbreak-drc-10000-cases.webp"
 imageAlt: "Ebola Bundibugyo outbreak in DR Congo featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "WHO Disease Outbreak News, Ebola disease caused by Bundibugyo virus, DRC, Kenya and Nigeria (DON625)"
     url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625"

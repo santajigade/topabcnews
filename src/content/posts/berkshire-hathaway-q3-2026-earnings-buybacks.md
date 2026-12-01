@@ -9,6 +9,7 @@ keywords: "berkshire hathaway q3 2026 earnings, berkshire buybacks, berkshire ca
 image: "/images/posts/berkshire-hathaway-q3-2026-earnings-buybacks.webp"
 imageAlt: "Berkshire Hathaway third quarter 2026 earnings featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Berkshire Hathaway Form 8-K, Exhibit 99.1, third quarter 2026 earnings release (SEC)"
     url: "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526452530/brka-ex99_1.htm"

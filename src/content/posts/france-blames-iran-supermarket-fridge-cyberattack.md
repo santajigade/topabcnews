@@ -9,6 +9,7 @@ keywords: "France Iran cyberattack, supermarket fridge hack, Shahid Kaveh, IRGC 
 image: "/images/posts/france-blames-iran-supermarket-fridge-cyberattack.webp"
 imageAlt: "Graphic on France blaming Iran for a cyberattack on supermarket refrigeration systems"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "AP (via ABC News): France blames Iran for last month's cyberattack on supermarket fridges"
     url: "https://abcnews.com/Business/wireStory/france-blames-iran-months-cyberattack-supermarket-fridges-137995438"

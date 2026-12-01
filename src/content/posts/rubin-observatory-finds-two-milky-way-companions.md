@@ -9,6 +9,7 @@ keywords: "Rubin Observatory discovery, Aquarius IV galaxy, Rubin-GC1 star clust
 image: "/images/posts/rubin-observatory-finds-two-milky-way-companions.webp"
 imageAlt: "Graphic on Rubin Observatory finding two Milky Way companions"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ScienceDaily (Yale University release): Rubin Observatory discovers two hidden companions of the Milky Way"
     url: "https://www.sciencedaily.com/releases/2026/11/261104012252.htm"

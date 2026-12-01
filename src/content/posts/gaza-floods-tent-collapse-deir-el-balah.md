@@ -9,6 +9,7 @@ keywords: "gaza floods, deir el-balah tent collapse, gaza winter storm, gaza dis
 image: "/images/posts/gaza-floods-tent-collapse-deir-el-balah.webp"
 imageAlt: "Gaza floods and Deir el-Balah tent collapse featured graphic"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera, Gaza authorities slam global 'inaction' after mudslide kills five people"
     url: "https://www.aljazeera.com/news/2026/11/9/gaza-authorities-slam-global-inaction-after-mudslide-kills-five-people"

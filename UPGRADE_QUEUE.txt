@@ -75,21 +75,21 @@ noindex 2026-11-30 | anuj-shrivatri-india-100th-chess-grandmaster | Sports | 202
 noindex 2026-11-30 | asian-stocks-rebound-taiwan-nikkei-ai-rally | Finance | 2026-11-09 | 962
 noindex 2026-11-30 | cop31-opens-antalya-climate-finance-dispute | World | 2026-11-09 | 1072
 noindex 2026-11-30 | sensex-nifty-close-november-9-psu-banks | Finance | 2026-11-09 | 871
-todo | rubin-observatory-finds-two-milky-way-companions | Science | 2026-11-09 | 854
-todo | gaza-floods-tent-collapse-deir-el-balah | World | 2026-11-09 | 1047
-todo | ebola-bundibugyo-outbreak-drc-10000-cases | Health | 2026-11-09 | 1034
-todo | berkshire-hathaway-q3-2026-earnings-buybacks | Finance | 2026-11-09 | 953
-todo | swachh-survekshan-2025-26-awards-november-11 | Yojana | 2026-11-09 | 943
-todo | turkey-aliaga-steel-plant-blast-17-killed | World | 2026-11-10 | 904
-todo | france-blames-iran-supermarket-fridge-cyberattack | Technology | 2026-11-10 | 822
-todo | pau-cubarsi-wins-golden-boy-2026 | Sports | 2026-11-10 | 768
-todo | vistar-scheme-rs-4371-crore-statistics | Yojana | 2026-11-10 | 944
-todo | trump-xi-putin-meeting-apec-shenzhen | World | 2026-11-10 | 1022
-todo | pt-usha-loses-ioa-som-election | Sports | 2026-11-10 | 891
-todo | nasa-astronaut-applications-2026-deadline | Science | 2026-11-10 | 819
-todo | stranger-things-other-worlds-prequel-netflix | Entertainment | 2026-11-10 | 833
-todo | wmo-2026-among-four-warmest-years-cop31 | Science | 2026-11-10 | 1072
-todo | demonetisation-10-years-cash-in-circulation-upi | Finance | 2026-11-10 | 943
+noindex 2026-12-01 | rubin-observatory-finds-two-milky-way-companions | Science | 2026-11-09 | 854
+noindex 2026-12-01 | gaza-floods-tent-collapse-deir-el-balah | World | 2026-11-09 | 1047
+noindex 2026-12-01 | ebola-bundibugyo-outbreak-drc-10000-cases | Health | 2026-11-09 | 1034
+noindex 2026-12-01 | berkshire-hathaway-q3-2026-earnings-buybacks | Finance | 2026-11-09 | 953
+done 2026-12-01 | swachh-survekshan-2025-26-awards-november-11 | Yojana | 2026-11-09 | 943
+noindex 2026-12-01 | turkey-aliaga-steel-plant-blast-17-killed | World | 2026-11-10 | 904
+noindex 2026-12-01 | france-blames-iran-supermarket-fridge-cyberattack | Technology | 2026-11-10 | 822
+noindex 2026-12-01 | pau-cubarsi-wins-golden-boy-2026 | Sports | 2026-11-10 | 768
+done 2026-12-01 | vistar-scheme-rs-4371-crore-statistics | Yojana | 2026-11-10 | 944
+noindex 2026-12-01 | trump-xi-putin-meeting-apec-shenzhen | World | 2026-11-10 | 1022
+noindex 2026-12-01 | pt-usha-loses-ioa-som-election | Sports | 2026-11-10 | 891
+noindex 2026-12-01 | nasa-astronaut-applications-2026-deadline | Science | 2026-11-10 | 819
+noindex 2026-12-01 | stranger-things-other-worlds-prequel-netflix | Entertainment | 2026-11-10 | 833
+noindex 2026-12-01 | wmo-2026-among-four-warmest-years-cop31 | Science | 2026-11-10 | 1072
+skip 2026-12-01 sources unreachable in this run, retry later | demonetisation-10-years-cash-in-circulation-upi | Finance | 2026-11-10 | 943
 todo | abu-dhabi-ukraine-russia-us-peace-talks-resume | World | 2026-11-10 | 974
 todo | india-vs-new-zealand-3rd-odi-hamilton-washed-out | Sports | 2026-11-10 | 788
 todo | trump-iran-war-effectively-over-qatar-talks | World | 2026-11-10 | 970

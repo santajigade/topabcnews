@@ -9,6 +9,7 @@ keywords: "PT Usha IOA election, Sportspersons of Merit election, IOA elections 
 image: "/images/posts/pt-usha-loses-ioa-som-election.webp"
 imageAlt: "Graphic on PT Usha losing the IOA Sportspersons of Merit election"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Free Press Journal (PTI): PT Usha loses IOA Sportspersons of Merit election"
     url: "https://www.freepressjournal.in/sports/pt-usha-loses-ioa-sportspersons-of-merit-election-saina-nehwal-3-others-win-amid-voting-controversy"

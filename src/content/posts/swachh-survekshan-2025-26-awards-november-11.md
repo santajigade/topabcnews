@@ -1,15 +1,22 @@
 ---
-title: "Swachh Survekshan 2025-26 Awards on Nov 11: 4,751 Cities Assessed"
+title: "Swachh Survekshan 2025-26 Results: Navi Mumbai Is Cleanest City"
 slug: "swachh-survekshan-2025-26-awards-november-11"
-description: "President Droupadi Murmu will present Swachh Survekshan 2025-26 awards on November 11 at Vigyan Bhawan after a survey of over 4,751 cities on 43 indicators."
+description: "Swachh Survekshan 2025-26 results: Navi Mumbai, Surat and Vijayawada top India, with winners by population group, riverfront, coastal and Himalayan towns."
 date: 2026-11-09T19:01:00+05:30
+updated: 2026-12-01T21:40:00+05:30
 category: "Yojana"
 tags: ["swachh survekshan", "swachh bharat mission urban", "cleanest city", "mohua", "droupadi murmu"]
-keywords: "swachh survekshan 2025-26, cleanest city india 2026, swachh survekshan awards date, swachh bharat mission urban"
+keywords: "swachh survekshan 2025-26 results, navi mumbai cleanest city, swachh survekshan 2025-26, cleanest city india 2026, swachh survekshan awards date, swachh bharat mission urban"
 image: "/images/posts/swachh-survekshan-2025-26-awards-november-11.webp"
 imageAlt: "Swachh Survekshan 2025-26 awards featured graphic"
 author: "Editorial Staff"
 sources:
+  - name: "PIB, MoHUA release on Swachh Survekshan 2025-26 award ceremony and Swachh Shehar Jodi results (13 November 2026)"
+    url: "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2336057"
+  - name: "ThePrint (PTI), Navi Mumbai takes cleanliness crown; Rewa tops riverfront towns, Rudrapur Himalayan cities"
+    url: "https://theprint.in/india/navi-mumbai-takes-cleanliness-crown-rewa-tops-riverfront-towns-rudrapur-himalayan-cities/3096396/"
+  - name: "Business Today, Navi Mumbai bags cleanest city tag under Swachh Survekshan 2025-26"
+    url: "https://www.businesstoday.in/india/story/navi-mumbai-bags-cleanest-city-tag-under-swachh-survekshan-2025-26-566922-2026-11-11"
   - name: "PIB, President of India to Confer 10th Edition Swachh Survekshan 2025-26 Awards (release listing, 9 November 2026)"
     url: "https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1"
   - name: "Asianet Newsable, President Droupadi Murmu to Confer Swachh Survekshan Awards on Nov 11"
@@ -20,82 +27,82 @@ sources:
     url: "https://www.tribuneindia.com/news/haryana/karnal-among-indias-top-3-cleanest-cities-selected-for-presidents-award"
 ---
 
-India's cleanest cities will be named this week. President Droupadi Murmu will present the Swachh Survekshan 2025-26 awards on Wednesday, November 11, 2026, at Vigyan Bhawan in New Delhi, the Ministry of Housing and Urban Affairs (MoHUA) said in an official statement on Monday, November 9. This is the 10th edition of the annual cleanliness survey, which is the main ranking tool under the Swachh Bharat Mission-Urban and now covers more than 4,751 cities and towns across the country.
+Navi Mumbai is India's cleanest city in Swachh Survekshan 2025-26. Surat came second and Vijayawada third. President Droupadi Murmu presented the awards at a ceremony in New Delhi on Wednesday, November 11, 2026. Indore, which had held the top spot for eight years in a row, was not in the race this time. It was moved into a new mentor city category, and there it finished second.
 
-## When and Where the Swachh Survekshan Awards Will Be Given
+This was the 10th edition of the survey, which the Ministry of Housing and Urban Affairs (MoHUA) runs under the Swachh Bharat Mission-Urban. It assessed 4,751 urban local bodies and gave out 60 national awards in 7 categories.
 
-The ceremony is being organised by the Department of Urban Development under MoHUA. Union Minister of Housing and Urban Affairs and Power Manohar Lal and Minister of State Tokhan Sahu will attend. The <a href="https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1" target="_blank" rel="noopener">Press Information Bureau release</a> announcing the event was issued on November 9.
+## Update (1 December 2026)
 
-The theme of this year's edition is "Swachhata Ki Nayi Pehel - Badhayein Haath, Karein Safai Saath", which loosely means a new step for cleanliness where everyone joins hands to keep surroundings clean.
+This post was first published before the ceremony. The results below come from the <a href="https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2336057" target="_blank" rel="noopener">official MoHUA release on PIB</a> and the PTI report of November 11. Earlier media reports had said Karnal was among the top three. The final national list does not include Karnal.
 
-Awards will be given across several categories. The official statement did not list the categories or name any winners in advance. Final rankings will be revealed at the ceremony.
+## Swachh Survekshan 2025-26 Winners at a Glance
 
-## How Cities Were Assessed This Year
+All the main ranks are in one table, so you can find your city without reading several lists.
 
-Swachh Survekshan began in 2016 with just 73 urban local bodies (ULBs). Ten editions later, it covers more than 4,751 cities, a sign of how far the exercise has grown.
+| Category | Rank 1 | Rank 2 | Rank 3 |
+|---|---|---|---|
+| Top 3 clean cities (national) | Navi Mumbai (Maharashtra) | Surat (Gujarat) | Vijayawada (Andhra Pradesh) |
+| Population above 10 lakh | Greater Visakhapatnam | Jabalpur | Lucknow |
+| Population 3 lakh to 10 lakh | Ujjain | Chandigarh | Guntur |
+| Population 50,000 to 3 lakh | Dewas (MP) | New Delhi Municipal Council | Sagar (MP) |
+| Population 20,000 to 50,000 | Vita (Maharashtra) | Aska (Odisha) | Panaji (Goa) |
+| Swachh River Front Town | Rewa (MP) | Bilaspur | Varanasi |
+| Swachh Coastal Town | Puri | Alappuzha (Kerala) | Ratnagiri (Maharashtra) |
+| Clean Himalayan City | Rudrapur (Uttarakhand) | Jammu | Shopian |
 
-For 2025-26, ULBs were judged on 43 indicators grouped under 10 assessment areas:
+The ministry says ranks were given in five population groups. The PTI report names four of them, and those four are shown above. The release also lists a "State/UT First Swachh City" award, but its winners were not in the text we checked, so they are left out here.
 
-| No. | Assessment area |
-|---|---|
-| 1 | Segregation of waste |
-| 2 | Collection and transportation |
-| 3 | Solid waste management |
-| 4 | Visible cleanliness |
-| 5 | Access to sanitation |
-| 6 | Mechanisation of desludging |
-| 7 | Ecosystem and institutional parameters |
-| 8 | Used water management |
-| 9 | Advocacy for cleanliness and welfare of sanitation workers |
-| 10 | Citizen feedback and grievance redressal |
+Madhya Pradesh did well across the table. Dewas, Sagar, Ujjain, Jabalpur and Rewa all picked up awards, and Indore placed in the mentor category.
 
-More than 3,000 trained assessors visited cities for ground checks, supported by real-time GPS-enabled monitoring. MoHUA said the entire process, from evidence submission by cities to verification, was digital, with quality checks at every stage.
+## Why Indore Is Not at Number One This Time
 
-## What Is New in Swachh Survekshan 2025-26
+From this edition, cities that had stayed at the top for years were taken out of the normal race. They now compete as mentors under the Swachh Shehar Jodi (SSJ) programme. Manohar Lal launched SSJ on September 27, 2025. It pairs about 70 mentor cities with about 191 mentee cities from 33 states and union territories, and its guiding idea is "Each One - Teach One". Under SSJ a pair is judged together, so a big city scores well only when its smaller partner improves too.
 
-The ministry has added several changes compared with earlier editions:
+| SSJ rank | Mentor city | Mentee town |
+|---|---|---|
+| 1 | Ahmedabad (million plus) | Sanand (20,000 to 50,000) |
+| 2 | Indore (million plus) | Depalpur (below 20,000) |
+| 3 | Tirupati (50,000 to 3 lakh) | Kuppam (20,000 to 50,000) |
 
-- **More weight on citizen feedback**, so residents' experience counts for more in the final score
-- **Wider coverage of water bodies**, including urban river fronts, coastlines and other water bodies
-- **New indicators on open defecation and open urination**, to check whether toilet access is actually being used
-- **Cleanliness of tourist and heritage hotspots** in cities
-- **Behaviour change work in schools**, aimed at building cleanliness habits early
+Only the best performing pair for each mentor city was considered. In the national top three list, the ministry left out cities that had already won SSJ awards.
 
-For residents, the citizen feedback change is the most direct. It means local complaints about missed garbage pickups or dirty public toilets can affect how a city is ranked, which gives municipal bodies a stronger reason to respond.
+## How Much the Smaller Towns Improved
 
-## Swachh Shehar Jodi: Big Cities Mentoring Smaller Ones
+These are the ministry's figures for mentee towns, comparing the 2024-25 survey with 2025-26:
 
-This year's awards will also recognise the best performers under Swachh Shehar Jodi, a mentorship programme launched by Manohar Lal on September 27, 2025. Described as the first urban waste management peer-learning programme of its kind, it pairs 70 mentor cities with 191 mentee cities across 33 states and union territories. All mentor and mentee cities signed a memorandum of understanding at the launch.
-
-According to figures shared by the ministry, mentee cities improved on several measures between Swachh Survekshan 2024 and the 2025-26 edition:
-
-| Indicator | SS 2024 | SS 2025-26 |
+| Indicator | 2024-25 | 2025-26 |
 |---|---|---|
 | Visible cleanliness | 48% | 70% |
-| Door-to-door collection | 52% | 74% |
-| Source segregation | 16% | 30% |
+| Door-to-door waste collection | 52% | 74% |
+| Source segregation (wet and dry waste kept apart) | 16% | 30% |
 | Access to sanitation | 11% | 38% |
 | Used water management | 32% | 53% |
 | Advocacy for cleanliness | 48% | 66% |
 
-The biggest jump was in access to sanitation, which more than tripled. Source segregation, where households separate wet and dry waste, nearly doubled but still remains low at 30%, showing how much work is left.
+Access to sanitation more than tripled. Source segregation nearly doubled, but at 30% most homes in these towns still do not separate their waste. That is where residents can help their town the most.
 
-## Early Signals Ahead of the Results
+## How the Survey Judged Cities
 
-While the ministry has not named winners, some cities have received invitations. <a href="https://www.tribuneindia.com/news/haryana/karnal-among-indias-top-3-cleanest-cities-selected-for-presidents-award" target="_blank" rel="noopener">The Tribune reported</a> that Karnal in Haryana has been invited to receive a President's Award after being placed among the country's top three cleanest cities. Karnal had also received a President's Award last year for a third place finish. The city's journey shows how rankings can change: it was ranked 115th in 2023 before climbing in the two editions since.
+The 2025-26 theme was "Swachhata Ki Nayi Pehel - Badhayein Haath, Karein Safai Saath". According to PIB, cities were scored on 176 sub-indicators grouped into 10 sections. These covered waste segregation, collection and transport, processing, visible cleanliness, toilets, desludging, used water, worker welfare and citizen feedback. More than 3,000 trained assessors visited cities, and GPS-enabled tracking followed their visits in real time. Business Today reported that this edition gave more weight to citizen feedback, so what residents report about garbage pickup and public toilets matters more to a city's score.
 
-Karnal's Municipal Commissioner Saloni Sharma called the selection a historic moment for the city, according to the report.
+The survey started in 2016 with 73 cities. This edition covered 4,751.
 
-### Key highlights
+## Swachh Survekshan 2025-26: Common Questions
 
-- Awards ceremony on November 11, 2026, at Vigyan Bhawan, New Delhi
-- President Droupadi Murmu to present the awards
-- 10th edition, covering more than 4,751 cities
-- 43 indicators across 10 areas, checked by over 3,000 assessors
-- Swachh Shehar Jodi pairs 70 mentor cities with 191 mentee cities
+**Which is the cleanest city in India in Swachh Survekshan 2025-26?**
+Navi Mumbai in Maharashtra was ranked first. Surat was second and Vijayawada third.
 
-## Why the Rankings Matter for Indian Cities
+**Why is Indore not the cleanest city this year?**
+Indore was moved into the new Swachh Shehar Jodi mentor category, where it ranked second alongside its mentee town Depalpur. Ahmedabad and Sanand ranked first.
 
-Swachh Survekshan has turned cleanliness into a competition between cities, and a good rank brings national recognition for local bodies and their sanitation workers. The survey also measures things residents feel every day, such as garbage collection, toilets and drain cleaning. Cleaner cities also matter for public health in a season when many urban areas battle poor air, as seen in <a href="/delhi-aqi-severe-diwali-health-tips/">Delhi's air quality ahead of Diwali</a>. Results on November 11 will show which cities have made the most progress.
+**Which is the cleanest city with over 10 lakh people?**
+Greater Visakhapatnam topped the above 10 lakh group, followed by Jabalpur and Lucknow.
 
-*This article is for general information only. Please check official MoHUA and Swachh Bharat Mission-Urban notices for final rankings and details.*
+**When were the awards given?**
+On November 11, 2026, in New Delhi. President Droupadi Murmu presented them, with Union Minister Manohar Lal and Minister of State Tokhan Sahu present.
+
+## What the Results Mean for Residents
+
+A good rank brings national attention and pride, but the tables also show where work is left. Mentee towns improved fast, and source segregation is still low. Clean streets also link to everyday health in cities that struggle with dust and smoke each winter, as our guide on <a href="/delhi-aqi-severe-diwali-health-tips/">Delhi's severe air quality</a> explains. The full PTI list of category winners is in <a href="https://theprint.in/india/navi-mumbai-takes-cleanliness-crown-rewa-tops-riverfront-towns-rudrapur-himalayan-cities/3096396/" target="_blank" rel="noopener">ThePrint's report</a>.
+
+*This article is general information only, not professional advice. Check official MoHUA and Swachh Bharat Mission-Urban notices for the complete award list.*
