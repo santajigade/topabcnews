@@ -9,6 +9,7 @@ keywords: "Booker Prize 2026 winner, M John Harrison, The End of Everything, old
 image: "/images/posts/booker-prize-2026-m-john-harrison-wins.webp"
 imageAlt: "Graphic announcing M John Harrison as winner of the 2026 Booker Prize"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Khaleej Times: At 81, British author M John Harrison becomes oldest-ever winner of Booker Prize 2026"
     url: "https://www.khaleejtimes.com/lifestyle/books/british-author-m-john-harrison-oldest-ever-winner-booker-prize-2026?amp=1"

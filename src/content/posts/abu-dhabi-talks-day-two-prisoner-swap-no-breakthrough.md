@@ -9,6 +9,7 @@ keywords: "Abu Dhabi talks day two, Ukraine Russia prisoner swap, Russia Ukraine
 image: "/images/posts/abu-dhabi-talks-day-two-prisoner-swap-no-breakthrough.webp"
 imageAlt: "Graphic on the second day of Ukraine, Russia and US peace talks in Abu Dhabi"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "PBS NewsHour (AP): Russia and Ukraine hold nearly 4 hours of U.S.-mediated talks in Abu Dhabi"
     url: "https://www.pbs.org/newshour/world/russia-and-ukraine-hold-nearly-4-hours-of-u-s-mediated-talks-in-abu-dhabi"

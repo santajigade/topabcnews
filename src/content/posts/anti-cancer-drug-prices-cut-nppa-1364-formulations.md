@@ -9,6 +9,7 @@ keywords: "anti-cancer drug price cut, NPPA trade margin cap, revised MRP cancer
 image: "/images/posts/anti-cancer-drug-prices-cut-nppa-1364-formulations.webp"
 imageAlt: "Graphic on NPPA cutting prices of anti-cancer medicines in India"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "The News Mill: NPPA enforces revised MRPs on 1,364 anti-cancer formulations"
     url: "https://thenewsmill.com/2026/11/nppa-enforces-revised-mrps-on-1364-anti-cancer-drugs-from-today/"

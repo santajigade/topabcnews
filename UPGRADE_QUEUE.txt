@@ -90,21 +90,21 @@ noindex 2026-12-01 | nasa-astronaut-applications-2026-deadline | Science | 2026-
 noindex 2026-12-01 | stranger-things-other-worlds-prequel-netflix | Entertainment | 2026-11-10 | 833
 noindex 2026-12-01 | wmo-2026-among-four-warmest-years-cop31 | Science | 2026-11-10 | 1072
 skip 2026-12-01 sources unreachable in this run, retry later | demonetisation-10-years-cash-in-circulation-upi | Finance | 2026-11-10 | 943
-todo | abu-dhabi-ukraine-russia-us-peace-talks-resume | World | 2026-11-10 | 974
-todo | india-vs-new-zealand-3rd-odi-hamilton-washed-out | Sports | 2026-11-10 | 788
-todo | trump-iran-war-effectively-over-qatar-talks | World | 2026-11-10 | 970
-todo | meta-ai-age-checks-teens-global-rollout | Technology | 2026-11-10 | 918
-todo | ozone-hole-2026-seventh-largest-nasa-noaa | Science | 2026-11-10 | 897
-todo | south-africa-local-elections-2026-anc-record-low | World | 2026-11-11 | 984
-todo | plfs-july-september-2026-unemployment-5-1-percent | Finance | 2026-11-11 | 825
-todo | booker-prize-2026-m-john-harrison-wins | Entertainment | 2026-11-11 | 827
-todo | chennai-open-2026-linette-title-adkar-bhosale-final | Sports | 2026-11-11 | 808
-todo | us-cpi-october-2026-inflation-fed-hike | Finance | 2026-11-11 | 902
-todo | supreme-court-whatsapp-digital-arrest-scams-plan | Technology | 2026-11-11 | 900
-todo | who-el-nino-health-emergency-grade-3-plan | Health | 2026-11-11 | 914
-todo | indonesia-vice-president-gibran-offers-resign | World | 2026-11-11 | 800
-todo | anti-cancer-drug-prices-cut-nppa-1364-formulations | Health | 2026-11-11 | 922
-todo | abu-dhabi-talks-day-two-prisoner-swap-no-breakthrough | World | 2026-11-11 | 1022
+noindex 2026-12-02 | abu-dhabi-ukraine-russia-us-peace-talks-resume | World | 2026-11-10 | 974
+noindex 2026-12-02 | india-vs-new-zealand-3rd-odi-hamilton-washed-out | Sports | 2026-11-10 | 788
+noindex 2026-12-02 | trump-iran-war-effectively-over-qatar-talks | World | 2026-11-10 | 970
+noindex 2026-12-02 | meta-ai-age-checks-teens-global-rollout | Technology | 2026-11-10 | 918
+noindex 2026-12-02 | ozone-hole-2026-seventh-largest-nasa-noaa | Science | 2026-11-10 | 897
+noindex 2026-12-02 | south-africa-local-elections-2026-anc-record-low | World | 2026-11-11 | 984
+done 2026-12-02 | plfs-july-september-2026-unemployment-5-1-percent | Finance | 2026-11-11 | 825
+noindex 2026-12-02 | booker-prize-2026-m-john-harrison-wins | Entertainment | 2026-11-11 | 827
+noindex 2026-12-02 | chennai-open-2026-linette-title-adkar-bhosale-final | Sports | 2026-11-11 | 808
+noindex 2026-12-02 | us-cpi-october-2026-inflation-fed-hike | Finance | 2026-11-11 | 902
+noindex 2026-12-02 | supreme-court-whatsapp-digital-arrest-scams-plan | Technology | 2026-11-11 | 900
+noindex 2026-12-02 | who-el-nino-health-emergency-grade-3-plan | Health | 2026-11-11 | 914
+noindex 2026-12-02 | indonesia-vice-president-gibran-offers-resign | World | 2026-11-11 | 800
+noindex 2026-12-02 | anti-cancer-drug-prices-cut-nppa-1364-formulations | Health | 2026-11-11 | 922
+noindex 2026-12-02 | abu-dhabi-talks-day-two-prisoner-swap-no-breakthrough | World | 2026-11-11 | 1022
 todo | anthropic-ipo-price-range-70-78-nasdaq | Finance | 2026-11-11 | 895
 todo | coreweave-q3-2026-revenue-168-percent-backlog | Technology | 2026-11-11 | 1083
 todo | baltic-states-drone-alerts-nato-jets-scrambled | World | 2026-11-11 | 784

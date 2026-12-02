@@ -9,6 +9,7 @@ keywords: "South Africa local elections 2026, ANC record low, DA Johannesburg, M
 image: "/images/posts/south-africa-local-elections-2026-anc-record-low.webp"
 imageAlt: "Graphic on South Africa's 2026 local election results and the ANC's record low vote share"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera: South Africa's ANC suffers setback in local elections"
     url: "https://www.aljazeera.com/news/2026/11/8/south-africas-anc-suffers-setback-in-local-elections"

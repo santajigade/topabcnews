@@ -9,6 +9,7 @@ keywords: "Trump Iran war effectively over, Qatar PM Trump meeting, Iran blockad
 image: "/images/posts/trump-iran-war-effectively-over-qatar-talks.webp"
 imageAlt: "Featured graphic on Trump saying the Iran war is effectively over"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera: After meeting Qatar PM, Trump calls Iran war effectively over militarily"
     url: "https://www.aljazeera.com/news/2026/11/9/trump-calls-iran-war-effectively-over-after-talks-with-qatar-pm"

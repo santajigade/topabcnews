@@ -1,30 +1,49 @@
 ---
 title: "PLFS July-September 2026: Unemployment Rate Falls to 5.1% in India"
 slug: "plfs-july-september-2026-unemployment-5-1-percent"
-description: "India's unemployment rate eased to 5.1% in July-September 2026 from 5.4%, PLFS data shows. Rural jobs and women's participation rose; urban rate edged up."
+description: "PLFS data: India's unemployment fell to 5.1% in July-September 2026 and 4.9% in October. Rural, urban and women's job numbers explained in simple tables."
 date: 2026-11-11T07:35:00+05:30
+updated: 2026-12-02T21:21:00+05:30
 category: "Finance"
 tags: ["plfs", "unemployment rate", "mospi", "jobs data", "indian economy", "female labour force"]
-keywords: "PLFS July-September 2026, India unemployment rate, MoSPI quarterly bulletin, labour force participation rate, rural unemployment"
+keywords: "PLFS July-September 2026, India unemployment rate, PLFS October 2026, MoSPI quarterly bulletin, labour force participation rate"
 image: "/images/posts/plfs-july-september-2026-unemployment-5-1-percent.webp"
 imageAlt: "Graphic showing India's unemployment rate falling to 5.1% in the July-September 2026 PLFS"
 author: "Editorial Staff"
 sources:
-  - name: "MoSPI Press Note on PLFS Quarterly Bulletin July-September 2026 (via India Education Diary)"
-    url: "https://indiaeducationdiary.in/press-note-on-periodic-labour-force-survey-plfs-quarterly-bulletin-july-september-2026/"
-  - name: "IndexBox: India labour market July-September 2026"
-    url: "https://www.indexbox.io/blog/indias-labour-market-improves-in-july-september-2026-as-participation-and-employment-rise/"
+  - name: "MoSPI Press Note, PLFS Quarterly Bulletin July-September 2026 (10 November 2026)"
+    url: "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794295684925_f604faa2-d13d-4df0-b9b7-2454962048b9_Press_note_July-Sept_2026_PLFS_QB.pdf"
+  - name: "MoSPI Press Note, PLFS Monthly Bulletin October 2026 (16 November 2026)"
+    url: "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794821636269_817c2262-e357-4db4-924d-486d18de277b_Monthly_Press_note_PLFS_Oct_2026.pdf"
   - name: "MoSPI: PLFS Monthly Press Note September 2026"
     url: "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf"
-  - name: "CrackTarget: Current Affairs 10 November 2026"
-    url: "https://cracktarget.com/current-affairs-10-november-2026/"
+  - name: "MoSPI Press Note, PLFS Quarterly Bulletin October-December 2025 (10 February 2026)"
+    url: "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1770719453921_1a3b8cae-43ae-4e1b-a5df-32941f4598a8_Press_note_Oct_dec_2025_PLFS_QB_updated.0_final.pdf"
+  - name: "ThePrint (PTI): India's unemployment rate eases to 4.9 pc in Oct"
+    url: "https://theprint.in/economy/indias-unemployment-rate-eases-to-4-9-pc-in-oct-female-participation-rises/3100102/"
 ---
 
-India's unemployment rate fell to 5.1% in the July to September 2026 quarter, down from 5.4% in April to June, according to the latest Periodic Labour Force Survey (PLFS) quarterly bulletin released by the National Statistics Office on November 10. The improvement came mainly from villages, where farm employment rose sharply, while joblessness in cities inched up slightly. More women also joined the workforce, pushing overall labour force participation to 55.5%.
+India's unemployment rate fell to 5.1% in July to September 2026, down from 5.4% in April to June, according to the Periodic Labour Force Survey (PLFS) quarterly bulletin released on November 10. Villages drove the fall: rural unemployment dropped to 4.3% while the urban rate edged up to 6.8%. More women joined the workforce, and overall labour force participation rose to 55.5%.
 
-## Headline Numbers From the PLFS Bulletin
+## Update (2 December 2026)
 
-The PLFS measures jobs using the Current Weekly Status (CWS) approach, which looks at what a person did in the seven days before the survey. All figures below are for people aged 15 years and above.
+The October 2026 monthly PLFS bulletin, released on November 16, shows the trend continuing. The unemployment rate slipped to 4.9% from 5.0% in September, and the urban rate fell to 6.7% from 6.9%, so the small urban rise seen in the quarter has not lasted so far. Rural unemployment held at 4.2%.
+
+| Indicator (age 15+) | October 2026 | September 2026 | October 2025 |
+|---|---|---|---|
+| Unemployment rate, all India | 4.9% | 5.0% | 5.2% |
+| Unemployment rate, rural | 4.2% | 4.2% | 4.4% |
+| Unemployment rate, urban | 6.7% | 6.9% | 7.0% |
+| Female unemployment, urban | 8.7% | 9.2% | not stated |
+| Labour force participation rate | 55.7% | 55.5% | 55.4% |
+| Female LFPR | 35.0% | 34.6% | 34.2% |
+| Worker population ratio | 53.0% | 52.7% | 52.5% |
+
+The <a href="https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794821636269_817c2262-e357-4db4-924d-486d18de277b_Monthly_Press_note_PLFS_Oct_2026.pdf" target="_blank" rel="noopener">October press note from the Ministry of Statistics</a> was based on 3,70,475 people surveyed. It does not give a date for the October to December quarterly bulletin. Last year, the bulletin for that quarter came out on 10 February.
+
+## Quarterly Numbers at a Glance
+
+PLFS uses the Current Weekly Status (CWS) method, which records what a person did in the seven days before the survey. All figures are for people aged 15 and above.
 
 | Indicator | July-Sept 2026 | April-June 2026 |
 |---|---|---|
@@ -36,41 +55,43 @@ The PLFS measures jobs using the Current Weekly Status (CWS) approach, which loo
 | Worker population ratio (WPR) | 52.7% | 51.7% |
 | Female WPR | 32.8% | 31.3% |
 
-Using population projections from the Health Ministry, the bulletin estimates that on average about 57.9 crore people aged 15 and above were employed during the quarter, of whom 40.5 crore were men and 17.4 crore were women. The survey covered 5,55,593 people, including 3,16,683 in rural areas and 2,38,910 in urban areas.
+The bulletin estimates that about 57.9 crore people aged 15 and above were employed in the quarter: 40.5 crore men and 17.4 crore women. The survey covered 5,55,593 people, 3,16,683 of them in villages and 2,38,910 in towns and cities. It is the sixth quarterly bulletin under the redesigned survey.
 
-## Villages Drive the Improvement
+## Monsoon Farm Work Lifted Rural Jobs
 
-The rural unemployment rate dropped to 4.3%, a clear fall from 4.8% in the previous quarter and slightly lower than 4.4% a year earlier. Rural labour force participation climbed to 58.1% from 56.9%, and the rural worker population ratio rose to 55.6% from 54.2%.
+Rural unemployment fell to 4.3% from 4.8%, and was also a little below the 4.4% of July to September 2025. Rural participation rose to 58.1% from 56.9%.
 
-Farming was the biggest change. The share of rural workers in agriculture jumped to 56.7% from 52.9% in April to June, a quarter that covers the monsoon months. At the same time, the share of rural workers in the secondary sector, which includes manufacturing, construction and mining, fell to 21.9% from 24.4%, and the tertiary or services share slipped to 21.4% from 22.7%. Self employment in villages rose to 62.7% of workers from 61.4%.
+The big shift was into farming, which is normal for a quarter that covers the monsoon sowing months. Agriculture's share of rural workers jumped to 56.7% from 52.9%. Manufacturing, construction and mining (the secondary sector) fell to 21.9% from 24.4%, and services fell to 21.4% from 22.7%. Self employment rose to 62.7% of rural workers from 61.4%. In short, more people found work, but much of it was seasonal farm and family work.
 
-## Cities See a Small Rise in Joblessness
+## Towns and Cities: Slightly Higher Joblessness, Better Job Quality
 
-Urban India told a slightly different story. The urban unemployment rate edged up to 6.8% from 6.7%, even as urban participation rose a little to 50.4% from 50.2%. Compared with a year ago, urban participation was 0.3 percentage points lower. The urban male LFPR stood at 77.3%.
+Urban unemployment rose a touch to 6.8% from 6.7%. Urban participation was 50.4%, up from 50.2% in the previous quarter but 0.3 percentage points lower than a year earlier. Urban male LFPR stood at 77.3%.
 
-There was some good news on job quality. The share of urban workers with regular wage or salaried jobs rose to 49.6% from 49.3% in the previous quarter. Casual labour, which usually means daily wage work without security, fell in both rural areas (21.7% from 22.5%) and urban areas (10.7% from 11.1%), and was lower than a year earlier in both.
+Job quality improved slightly. Regular wage or salaried workers made up 49.6% of urban workers, up from 49.3%. Casual labour, meaning daily wage work without a fixed contract, fell in villages (21.7% from 22.5%) and in cities (10.7% from 11.1%).
 
-## More Women in the Workforce
+## How to Read These Terms Without Confusion
 
-Women's participation continued to rise. The female LFPR reached 34.7% against 33.2% in the April to June quarter, and the female worker population ratio improved to 32.8% from 31.3%. The rise came in the same quarter that rural participation and farm employment climbed.
+Many readers mix up the three main PLFS measures. Here is what each one means in plain words:
 
-### Key highlights
+- **Labour force participation rate (LFPR):** the share of people aged 15+ who are either working or looking for work. 55.5% means about 55 out of every 100 adults are in the job market.
+- **Worker population ratio (WPR):** the share of all people aged 15+ who actually have work. This is always lower than LFPR.
+- **Unemployment rate (UR):** the share of people in the labour force (not the whole population) who are looking for work but did not find any. A housewife or student not seeking a job is not counted as unemployed.
+- **Monthly vs quarterly:** since January 2025, MoSPI publishes both. They are calculated separately, which is why the quarterly 5.1% does not equal the average of the monthly readings. The <a href="https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf" target="_blank" rel="noopener">September monthly note</a>, for example, showed 5.0% for both August and September.
 
-- All India unemployment: 5.1%, down from 5.4%.
-- Rural unemployment: 4.3%, the main driver of the fall.
-- Urban unemployment: 6.8%, up marginally from 6.7%.
-- Female labour force participation: 34.7%, up 1.5 points.
-- About 57.9 crore people estimated to be employed.
-- Casual labour share fell in both villages and cities.
+For job seekers, the useful signal is the urban rate for women, which was still 8.7% in October, against 6.0% for urban men. State schemes such as the <a href="/west-bengal-bhorosha-unemployment-allowance-rs-2000/">Bengal Bhorosha unemployment allowance</a> are aimed at this gap. Household borrowers watching the wider economy can also read our explainer on the <a href="/rbi-december-2026-rate-hike-emi-impact/">RBI December policy and EMIs</a>.
 
-## How the Quarterly and Monthly Data Fit Together
+## PLFS Data: Common Questions
 
-Since January 2025, the government has run a redesigned PLFS that produces monthly and quarterly estimates for both rural and urban India. The July to September 2026 bulletin is the sixth quarterly release under this format. The <a href="https://www.mospi.gov.in/uploads/latestReleases/latest_release_1792060004197_6c3ba64d-1853-4b3d-98fb-d750d5ec8a5d_Monthly_Press_note_PLFS_Sep_2026.pdf" target="_blank" rel="noopener">monthly PLFS note for September 2026</a> from the Ministry of Statistics had already shown the unemployment rate steady at 5.0% in both August and September, with urban unemployment at 6.9% in September. The quarterly number is calculated separately, which is why it does not exactly match the monthly readings.
+**What is India's latest unemployment rate?**
+The October 2026 monthly PLFS shows 4.9% for people aged 15 and above. The latest quarterly figure, for July to September 2026, is 5.1%.
 
-The jobs data adds to other recent signals on the economy, such as the <a href="/india-services-pmi-october-2026-four-month-high/">services PMI reaching a four month high in October</a>. For a global comparison, the latest <a href="/us-jobs-report-october-2026-165000/">US jobs report</a> showed 165,000 jobs added in October.
+**Who releases PLFS data and where can I download it?**
+The National Statistics Office under the Ministry of Statistics and Programme Implementation releases it. Bulletins and press notes are posted on the <a href="https://www.mospi.gov.in/" target="_blank" rel="noopener">MoSPI website</a>.
 
-## What the Data Means for Workers and Policy
+**Why is urban unemployment higher than rural?**
+In villages, many people do family farm work or self employment, which counts as being employed. In cities, more people look for salaried jobs, and those who have not found one are counted as unemployed.
 
-The July to September numbers show a labour market that is broadly improving, led by villages and by more women stepping into work. The weak spot remains urban joblessness, which stayed close to 7%, and the gains depend heavily on farm work in villages. Economists will watch the October to December bulletin to see whether rural gains hold and whether cities can add more regular salaried jobs. The full release is available on the <a href="https://www.mospi.gov.in/" target="_blank" rel="noopener">Ministry of Statistics and Programme Implementation website</a>.
+**When is the next quarterly PLFS bulletin?**
+MoSPI has not announced a date for the October to December 2026 bulletin. The same quarter's bulletin last year was released on 10 February 2026.
 
 *This article is for general information only and is not financial or professional advice.*

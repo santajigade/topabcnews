@@ -9,6 +9,7 @@ keywords: "Indonesia vice president resign, Gibran Rakabuming Raka, Prabowo Subi
 image: "/images/posts/indonesia-vice-president-gibran-offers-resign.webp"
 imageAlt: "Graphic on Indonesia Vice President Gibran offering to resign"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Associated Press via WGCU, Indonesia's VP offers resignation as questions mount over his eligibility"
     url: "https://www.wgcu.org/2026-11-10/indonesias-vp-offers-resignation-as-questions-mount-over-his-eligibility"

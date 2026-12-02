@@ -9,6 +9,7 @@ keywords: "Meta AI age checks, Instagram teen accounts, Meta age estimation glob
 image: "/images/posts/meta-ai-age-checks-teens-global-rollout.webp"
 imageAlt: "Featured graphic on Meta expanding AI age checks for teens worldwide"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Al Jazeera: Meta rolls out automated age checks for teens globally"
     url: "https://www.aljazeera.com/news/2026/11/9/meta-rolls-out-automated-age-checks-for-teens-globally"

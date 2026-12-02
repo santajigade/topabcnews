@@ -9,6 +9,7 @@ keywords: "digital arrest scam Supreme Court, WhatsApp action plan, I4C, cyber f
 image: "/images/posts/supreme-court-whatsapp-digital-arrest-scams-plan.webp"
 imageAlt: "Graphic on Supreme Court asking WhatsApp for a plan against digital arrest scams"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "The Federal, Supreme Court asks WhatsApp to submit action plan to tackle digital arrest scams"
     url: "https://thefederal.com/category/news/supreme-court-asks-whatsapp-to-submit-action-plan-to-tackle-digital-arrest-scams-262436"

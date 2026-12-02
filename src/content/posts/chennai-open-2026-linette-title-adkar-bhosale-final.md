@@ -9,6 +9,7 @@ keywords: "Chennai Open 2026, Magda Linette, Vaishnavi Adkar Rutuja Bhosale, fir
 image: "/images/posts/chennai-open-2026-linette-title-adkar-bhosale-final.webp"
 imageAlt: "Graphic on the Chennai Open 2026 singles and doubles finals"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Tennis Majors: Linette beats Tjen to win the 2026 Chennai Open"
     url: "https://www.tennismajors.com/wta-tour-news/wta-chennai-open/linette-ends-tjens-chennai-reign-to-win-first-title-since-2024-866264.html"

@@ -9,6 +9,7 @@ keywords: "US CPI October 2026, US inflation 0.4%, Fed rate hike December 2026, 
 image: "/images/posts/us-cpi-october-2026-inflation-fed-hike.webp"
 imageAlt: "Graphic on US October 2026 CPI inflation and Federal Reserve rate hike odds"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "US Bureau of Labor Statistics, Consumer Price Index Summary, October 2026"
     url: "https://www.bls.gov/news.release/cpi.nr0.htm"

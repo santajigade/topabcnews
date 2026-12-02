@@ -9,6 +9,7 @@ keywords: "India vs New Zealand 3rd ODI, IND vs NZ Hamilton rain, India lead ser
 image: "/images/posts/india-vs-new-zealand-3rd-odi-hamilton-washed-out.webp"
 imageAlt: "Graphic on the rain-abandoned third ODI between India and New Zealand in Hamilton"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Outlook India: India vs New Zealand 3rd ODI highlights, rain washes out Hamilton clash"
     url: "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-3rd-odi-live-score-updates-highlights"

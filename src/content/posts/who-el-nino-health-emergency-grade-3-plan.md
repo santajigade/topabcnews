@@ -9,6 +9,7 @@ keywords: "WHO El Nino health emergency, Grade 3 response, El Nino 2026 health r
 image: "/images/posts/who-el-nino-health-emergency-grade-3-plan.webp"
 imageAlt: "Graphic on WHO El Nino health emergency response plan"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "WHO, Global Preparedness and Response to El Nino Related Public Health Risks and Emergencies, Strategic Preparedness and Response Plan"
     url: "https://www.who.int/publications/m/item/who-global-preparedness-and-response-to-el-nino-related-public-health-risks-and-emergencies-strategic-preparedness-and-response-plan"

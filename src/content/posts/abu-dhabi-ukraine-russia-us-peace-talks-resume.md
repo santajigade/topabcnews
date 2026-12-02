@@ -9,6 +9,7 @@ keywords: "Abu Dhabi peace talks, Ukraine Russia US talks November 2026, Zelensk
 image: "/images/posts/abu-dhabi-ukraine-russia-us-peace-talks-resume.webp"
 imageAlt: "Graphic on the resumption of Ukraine, Russia and US peace talks in Abu Dhabi"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Kyiv Independent: Ukraine, Russia, US resume trilateral peace talks in Abu Dhabi after 9-month pause"
     url: "https://kyivindependent.com/ukraine-russia-us-resume-trilateral-peace-talks-in-abu-dhabi-after-9-month-pause/"

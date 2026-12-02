@@ -9,6 +9,7 @@ keywords: "ozone hole 2026, Antarctic ozone hole size, NASA NOAA ozone report, M
 image: "/images/posts/ozone-hole-2026-seventh-largest-nasa-noaa.webp"
 imageAlt: "Featured graphic on the 2026 Antarctic ozone hole report"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "NOAA: NOAA, NASA release measurements of 2026 ozone hole"
     url: "https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole"
