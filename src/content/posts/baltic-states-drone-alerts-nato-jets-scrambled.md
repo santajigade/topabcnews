@@ -9,6 +9,7 @@ keywords: "Baltic drone alerts, Lithuania Latvia drone shelter warning, NATO jet
 image: "/images/posts/baltic-states-drone-alerts-nato-jets-scrambled.webp"
 imageAlt: "Graphic on drone alerts across the Baltic states"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Reuters via MarketScreener: Baltic nations, Finland issue overnight drone warnings as Russia, Ukraine exchange strikes"
     url: "https://www.marketscreener.com/news/latvia-lithuania-warn-of-threat-in-airspace-near-belarus-ce785edad08df62d"

@@ -105,21 +105,21 @@ noindex 2026-12-02 | who-el-nino-health-emergency-grade-3-plan | Health | 2026-1
 noindex 2026-12-02 | indonesia-vice-president-gibran-offers-resign | World | 2026-11-11 | 800
 noindex 2026-12-02 | anti-cancer-drug-prices-cut-nppa-1364-formulations | Health | 2026-11-11 | 922
 noindex 2026-12-02 | abu-dhabi-talks-day-two-prisoner-swap-no-breakthrough | World | 2026-11-11 | 1022
-todo | anthropic-ipo-price-range-70-78-nasdaq | Finance | 2026-11-11 | 895
-todo | coreweave-q3-2026-revenue-168-percent-backlog | Technology | 2026-11-11 | 1083
-todo | baltic-states-drone-alerts-nato-jets-scrambled | World | 2026-11-11 | 784
-todo | new-zealand-test-squad-india-ravindra-conway-return | Sports | 2026-11-11 | 801
-todo | mother-dairy-milk-price-hike-delhi-ncr-november-12 | Finance | 2026-11-12 | 997
-todo | guterres-cop31-climate-crisis-outrunning-us | World | 2026-11-12 | 1080
-todo | google-gemini-4-carbon-rollout-pricing-swarm | Technology | 2026-11-12 | 964
-todo | spain-general-strike-housing-crisis-4-million | World | 2026-11-12 | 1012
-todo | hardik-pandya-punjab-kings-arshdeep-mumbai-trade | Sports | 2026-11-12 | 794
-todo | google-november-pixel-drop-gemini-pixel-tag | Technology | 2026-11-12 | 851
-todo | brooklyn-flatbush-building-collapse-two-dead | World | 2026-11-12 | 935
-todo | stand-up-india-extended-2031-cgfmu-mudra | Yojana | 2026-11-12 | 835
-todo | india-bans-lithium-ion-black-mass-export | Technology | 2026-11-12 | 855
-todo | india-retail-inflation-october-2026-six-percent | Finance | 2026-11-12 | 981
-todo | global-carbon-budget-2026-fossil-emissions-fall | Science | 2026-11-12 | 930
+noindex 2026-12-03 | anthropic-ipo-price-range-70-78-nasdaq | Finance | 2026-11-11 | 895
+noindex 2026-12-03 | coreweave-q3-2026-revenue-168-percent-backlog | Technology | 2026-11-11 | 1083
+noindex 2026-12-03 | baltic-states-drone-alerts-nato-jets-scrambled | World | 2026-11-11 | 784
+noindex 2026-12-03 | new-zealand-test-squad-india-ravindra-conway-return | Sports | 2026-11-11 | 801
+done 2026-12-03 | mother-dairy-milk-price-hike-delhi-ncr-november-12 | Finance | 2026-11-12 | 997
+noindex 2026-12-03 | guterres-cop31-climate-crisis-outrunning-us | World | 2026-11-12 | 1080
+noindex 2026-12-03 | google-gemini-4-carbon-rollout-pricing-swarm | Technology | 2026-11-12 | 964
+noindex 2026-12-03 | spain-general-strike-housing-crisis-4-million | World | 2026-11-12 | 1012
+noindex 2026-12-03 | hardik-pandya-punjab-kings-arshdeep-mumbai-trade | Sports | 2026-11-12 | 794
+noindex 2026-12-03 | google-november-pixel-drop-gemini-pixel-tag | Technology | 2026-11-12 | 851
+noindex 2026-12-03 | brooklyn-flatbush-building-collapse-two-dead | World | 2026-11-12 | 935
+done 2026-12-03 | stand-up-india-extended-2031-cgfmu-mudra | Yojana | 2026-11-12 | 835
+noindex 2026-12-03 | india-bans-lithium-ion-black-mass-export | Technology | 2026-11-12 | 855
+done 2026-12-03 | india-retail-inflation-october-2026-six-percent | Finance | 2026-11-12 | 981
+noindex 2026-12-03 | global-carbon-budget-2026-fossil-emissions-fall | Science | 2026-11-12 | 930
 todo | scott-colom-wins-mississippi-senate-race | World | 2026-11-12 | 923
 todo | jensen-huang-resigns-nvidia-ceo-colette-kress-interim | Technology | 2026-11-13 | 902
 todo | pope-leo-peru-homecoming-lima-chiclayo | World | 2026-11-13 | 897

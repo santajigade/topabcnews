@@ -9,6 +9,7 @@ keywords: "Google November Pixel Drop, Pixel Tag price, Gemini Intelligence Pixe
 image: "/images/posts/google-november-pixel-drop-gemini-pixel-tag.webp"
 imageAlt: "Graphic on Google's November 2026 Pixel Drop and the new Pixel Tag tracker"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Google Blog: November Pixel Drop, Gemini Intelligence and Pixel Tag"
     url: "https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/"

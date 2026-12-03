@@ -9,6 +9,7 @@ keywords: "Hardik Pandya Punjab Kings, Arshdeep Singh Mumbai Indians, IPL 2027 t
 image: "/images/posts/hardik-pandya-punjab-kings-arshdeep-mumbai-trade.webp"
 imageAlt: "Graphic on the Hardik Pandya and Arshdeep Singh IPL 2027 trade"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Mumbai Indians: Mumbai Indians trade Hardik Pandya to Punjab Kings; Arshdeep Singh joins Mumbai Indians"
     url: "https://www.mumbaiindians.com/news/mumbai-indians-trade-hardik-pandya-to-punjab-kings-arshdeep-singh-joins-mumbai-indians"

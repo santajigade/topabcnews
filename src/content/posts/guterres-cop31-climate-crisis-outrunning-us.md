@@ -9,6 +9,7 @@ keywords: "Guterres COP31 speech, COP31 leaders summit, COP31 electrification ta
 image: "/images/posts/guterres-cop31-climate-crisis-outrunning-us.webp"
 imageAlt: "Graphic on UN chief Guterres speech at the COP31 leaders summit"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Reuters via Cyprus Mail: UN chief warns world on path to destruction at COP31"
     url: "https://cyprus-mail.com/2026/11/11/un-chief-warns-world-on-path-to-destruction-at-cop31"

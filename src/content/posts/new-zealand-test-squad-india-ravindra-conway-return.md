@@ -9,6 +9,7 @@ keywords: "New Zealand Test squad vs India, NZ vs IND Test series 2026, Rachin R
 image: "/images/posts/new-zealand-test-squad-india-ravindra-conway-return.webp"
 imageAlt: "Graphic on New Zealand Test squad for India series"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "CricTracker: New Zealand announce 14-member squad for Test series against India"
     url: "https://www.crictracker.com/cricket-news/new-zealand-announce-14-member-squad-for-test-series-against-india-duffy-ravindra-returns-6609/"

@@ -9,6 +9,7 @@ keywords: "Brooklyn building collapse, Flatbush collapse, New York building coll
 image: "/images/posts/brooklyn-flatbush-building-collapse-two-dead.webp"
 imageAlt: "Graphic on the building collapse in Flatbush, Brooklyn, New York"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ABC7 New York: Flatbush, Brooklyn building collapse leaves 2 dead, 17 injured as search continues"
     url: "https://abc7ny.com/post/flatbush-brooklyn-building-collapse-leaves-2-dead-17-injured-search-continues/20035354/"

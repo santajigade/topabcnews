@@ -9,6 +9,7 @@ keywords: "CoreWeave Q3 2026 results, CoreWeave revenue backlog, AI cloud earnin
 image: "/images/posts/coreweave-q3-2026-revenue-168-percent-backlog.webp"
 imageAlt: "Graphic on CoreWeave third quarter 2026 earnings"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "CoreWeave investor relations: CoreWeave Reports Strong Third Quarter 2026 Results"
     url: "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"

@@ -9,6 +9,7 @@ keywords: "Anthropic IPO price range, Anthropic valuation, ANT Nasdaq listing, A
 image: "/images/posts/anthropic-ipo-price-range-70-78-nasdaq.webp"
 imageAlt: "Graphic on Anthropic IPO price range and Nasdaq listing"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ABC News: Anthropic says it could be worth as much as $1.4T, according to new IPO filing"
     url: "https://abcnews.com/Business/anthropic-seeks-70-78-share-new-ipo-filing/story?id=138007081"

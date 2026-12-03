@@ -9,6 +9,7 @@ keywords: "Spain general strike, Spain housing crisis, Spain strike November 202
 image: "/images/posts/spain-general-strike-housing-crisis-4-million.webp"
 imageAlt: "Graphic on Spain's nationwide general strike over the housing crisis"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Reuters via Investing.com: Millions of Spaniards stage first general strike in 14 years as anger over housing leads to clashes"
     url: "https://www.investing.com/news/economy-news/millions-of-spaniards-stage-first-general-strike-in-14-years-as-anger-over-housing-leads-to-clashes-5020109"

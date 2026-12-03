@@ -9,6 +9,7 @@ keywords: "Global Carbon Budget 2026, fossil CO2 emissions 2026, India carbon em
 image: "/images/posts/global-carbon-budget-2026-fossil-emissions-fall.webp"
 imageAlt: "Graphic on the Global Carbon Budget 2026 projection of a dip in fossil fuel CO2 emissions"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "Carbon Brief: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use"
     url: "https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-iran-conflict-hits-oil-use"

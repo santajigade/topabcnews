@@ -9,6 +9,7 @@ keywords: "Gemini 4 Carbon, Gemini 4 Carbon price, Gemini 4 Carbon API, Gemini A
 image: "/images/posts/google-gemini-4-carbon-rollout-pricing-swarm.webp"
 imageAlt: "Graphic on Google's Gemini 4 Carbon AI model rollout"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "9to5Google: Gemini 4 Carbon rolling out to Gemini app for AI Ultra, Argon remains"
     url: "https://9to5google.com/2026/11/10/gemini-app-4-carbon/"

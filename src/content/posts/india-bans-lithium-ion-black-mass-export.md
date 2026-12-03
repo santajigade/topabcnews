@@ -9,6 +9,7 @@ keywords: "black mass export ban India, lithium-ion battery waste export ban, DG
 image: "/images/posts/india-bans-lithium-ion-black-mass-export.webp"
 imageAlt: "Graphic on India's ban on exporting lithium-ion battery black mass"
 author: "Editorial Staff"
+noindex: true
 sources:
   - name: "ThePrint: Govt bans export of specified lithium-ion battery black mass with immediate effect"
     url: "https://theprint.in/india/govt-bans-export-of-specified-lithium-ion-battery-black-mass-with-immediate-effect/3095848/"
