@@ -1,7 +1,8 @@
 ---
-title: "RBI December 2026 Policy: S&P Sees 25 bps Hike, What EMIs Could Pay"
+title: "RBI Hikes Repo Rate to 6% in December 2026: What Your EMI Pays Now"
 slug: "rbi-december-2026-rate-hike-emi-impact"
-description: "RBI's MPC meets December 2 to 4 with repo at 5.50%. S&P expects a 25 bps hike and 6% by March 2027. See how much a home loan EMI could rise."
+description: "RBI raised the repo rate by 50 bps to 6% on December 4, 2026. New SDF, MSF, vote, inflation and GDP forecasts, and how much home loan EMIs rise."
+updated: 2026-12-04T10:55:00+05:30
 date: 2026-11-25T06:50:00+05:30
 category: "Finance"
 tags: ["RBI", "repo rate", "MPC December 2026", "home loan EMI", "S&P Global", "inflation"]
@@ -16,7 +17,42 @@ sources:
     url: "https://www.business-standard.com/economy/news/s-p-cuts-india-s-fy28-growth-forecast-to-7-sees-rbi-rate-hike-in-dec-126112301317_1.html"
   - name: "Dainik Jagran English: RBI's December policy meeting, repo rate decision on December 4"
     url: "https://english.dainikjagranmpcg.com/business/rbi%E2%80%99s-december-policy-meeting-repo-rate-decision-on-december-4/article-46154"
+  - name: "Business Today: RBI hikes repo rate by 50 bps, maintains calibrated tightening stance"
+    url: "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04"
+  - name: "The Week: RBI hikes repo rate by 50bps to 6% to tackle inflation"
+    url: "https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html"
+  - name: "Upstox: RBI MPC December 2026 live updates"
+    url: "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
 ---
+
+## Update (December 4, 2026): RBI Raises Repo Rate by 50 bps to 6%
+
+The RBI went further than S&P expected. On December 4 the MPC raised the repo rate by 50 basis points, from 5.50% to 6.00%, and kept its stance at "calibrated tightening". The 6% rate S&P had expected by the end of March 2027 is already here.
+
+| Item | After December 4 |
+|---|---|
+| Repo rate | 6.00% (up 0.50 points) |
+| Standing Deposit Facility (SDF) | 5.75% |
+| Marginal Standing Facility (MSF) and Bank Rate | 6.25% |
+| Stance | Calibrated tightening (unchanged) |
+| Vote | 5 for 50 bps, 1 for 25 bps (Dr Nagesh Kumar) |
+| CPI inflation projection, 2026-27 | 5.3% |
+| CPI projection, October to December 2026 | 6.3% |
+| GDP growth projection, 2026-27 | 7.5% |
+
+Governor Sanjay Malhotra said "headline inflation has exceeded the upper tolerance level of 6%", and that it is expected to stay above or close to 6% over the next three quarters. <a href="https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04" target="_blank" rel="noopener">Business Today reported</a> that he pointed to rising inflation, high crude prices and a volatile rupee. The RBI also raised its growth estimate for this year to 7.5%, <a href="https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html" target="_blank" rel="noopener">The Week reported</a>. The full statement will be on the <a href="https://www.rbi.org.in/" target="_blank" rel="noopener">RBI website</a>.
+
+### What a 50 bps Hike Does to Your EMI
+
+If your home loan is linked to the repo rate and you were paying 8.50%, your rate goes to about 9.00% at the next reset. Here is what that means over 20 years. These are worked examples, not bank quotes.
+
+| Loan amount (20 years) | EMI at 8.50% | EMI at 9.00% | Extra per month | Extra per year |
+|---|---|---|---|---|
+| Rs 25 lakh | Rs 21,696 | Rs 22,493 | Rs 798 | Rs 9,571 |
+| Rs 50 lakh | Rs 43,391 | Rs 44,986 | Rs 1,595 | Rs 19,142 |
+| Rs 75 lakh | Rs 65,087 | Rs 67,479 | Rs 2,393 | Rs 28,712 |
+
+Your bank will tell you the new rate and the reset date. Some lenders stretch the tenure instead of raising the EMI, so check which one they have done to your loan. Fixed rate loans do not change. The report below was written before the decision and is kept as it was.
 
 The Reserve Bank of India's Monetary Policy Committee (MPC) meets from December 2 to 4, 2026, and will announce its decision on Thursday, December 4. The repo rate is 5.50% after a 25 basis point hike in October. On Monday, November 23, S&P Global Ratings said it expects the RBI to raise rates by another 25 basis points in December and once more early in 2027, which would take the repo rate to 6% by the end of March 2027.
 
@@ -81,11 +117,11 @@ The RBI's own October projection put 2026-27 growth at 7.1%.
 
 ## RBI December Policy: Common Questions
 
-**When will the RBI announce its December 2026 policy?**
-The MPC meets from December 2 to 4, 2026, and the decision is due on December 4.
+**What did the RBI decide on December 4, 2026?**
+The MPC raised the repo rate by 50 basis points to 6.00% and kept the stance at calibrated tightening.
 
 **What is the current repo rate?**
-The repo rate is 5.50%. The RBI raised it by 25 basis points at its October 5 to 7 meeting.
+The repo rate is 6.00% from December 4, 2026. It was 5.50% after the October hike.
 
 **Will my home loan EMI go up if the RBI hikes rates?**
 If your loan is a floating rate loan linked to the repo rate, the rate rises at the next reset. Your lender may raise the EMI or extend the tenure instead.
