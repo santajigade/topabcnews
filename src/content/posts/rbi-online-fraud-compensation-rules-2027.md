@@ -3,6 +3,7 @@ title: "RBI Fraud Rules From Jan 1, 2027: Rs 25,000 Payout, 5-Day Window"
 slug: "rbi-online-fraud-compensation-rules-2027"
 description: "From January 1, 2027, banks must prove you were careless before refusing a fraud refund. How the 5-day rule and the Rs 25,000 one-time payout work."
 date: 2026-12-09T07:20:00+05:30
+updated: 2026-12-09T16:10:00+05:30
 category: "Finance"
 tags: ["RBI", "online fraud", "UPI fraud", "bank refund", "cyber crime 1930"]
 keywords: "RBI fraud compensation 2027, customer liability unauthorised transaction, online fraud refund rules, 5 day reporting rule, Rs 25000 compensation"
@@ -22,11 +23,31 @@ sources:
     url: "https://www.outlookmoney.com/banking/who-pays-when-a-digital-fraud-takes-place-rbi-shifts-burden-of-proof-to-banks"
   - name: "Corplaw Updates, RBI Overhauls Customer Liability Framework for Digital Banking Fraud"
     url: "https://www.corplawupdates.in/updates/rbi-fraudulent-ebt-customer-protection-compensation-directions"
+  - name: "Business Standard, 3 banks to stop SMS alerts for transactions up to Rs 500: How to stay updated (Dec 9, 2026)"
+    url: "https://www.business-standard.com/finance/personal-finance/3-banks-to-stop-sms-alerts-for-transactions-up-to-500-how-to-stay-updated-126120900682_1.html"
+  - name: "Business Standard, Banks to stop SMS alerts for transactions of Rs 500 or less from January 2027"
+    url: "https://www.business-standard.com/finance/news/banks-stop-sms-alerts-transactions-500-or-less-january-2027-rbi-notice-126120900222_1.html"
 ---
 
 If money leaves your bank account through a UPI, card or net banking fraud on or after January 1, 2027, new Reserve Bank of India rules decide who pays for it. The bank now has to prove you were careless before it can refuse a refund. And for the first time, even people who were tricked into sharing an OTP can get some money back: 85% of the loss, capped at Rs 25,000, once in a lifetime. The catch: you have to report the fraud within 5 calendar days of the day it happened.
 
 The rules come from the <a href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0" target="_blank" rel="noopener">RBI's Third Amendment Directions, 2026</a>, issued on June 24, 2026 for commercial banks such as SBI, HDFC Bank and ICICI Bank. Matching amendments were issued on the same day for other bank types, including small finance banks, payments banks, regional rural banks and co-operative banks.
+
+## Update (December 9, 2026): HDFC, ICICI and Canara Cut SMS Alerts on Small Payments
+
+Three banks have now said how they will use the RBI's Rs 500 SMS rule, as <a href="https://www.business-standard.com/finance/personal-finance/3-banks-to-stop-sms-alerts-for-transactions-up-to-500-how-to-stay-updated-126120900682_1.html" target="_blank" rel="noopener">reported by Business Standard</a>. The RBI makes an instant SMS compulsory only for electronic payments above Rs 500. For Rs 500 or less, each bank decides, and if it does send an SMS it cannot charge for it.
+
+| Bank | From | What stops | What continues |
+|---|---|---|---|
+| HDFC Bank | Jan 1, 2027 | SMS for UPI payments of Rs 500 or less | Email alerts for every UPI payment |
+| ICICI Bank | Jan 7, 2027 | SMS for electronic transactions of Rs 500 or less | Email alerts |
+| Canara Bank | Jan 1, 2027 | SMS for debits of Rs 200 or less and credits of Rs 500 or less | Email alerts for all digital transactions, if your email is registered |
+
+Nothing reported so far says these banks will let customers switch the small-payment SMS back on. Since a small fraudulent payment may now arrive without an SMS, three things help you stay inside the 5-day reporting window explained below:
+
+1. Register and verify your email ID with the bank. Under the RBI rules, banks must email you for every electronic transaction once an email address is on record.
+2. Turn on push notifications in your bank's mobile app.
+3. Check your UPI history or mini statement every few days, not just at month end.
 
 | Rule | What it says |
 |---|---|
